@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-google-genai
+langchain-community
+chromadb
+PyMuPDF
+pypdf
+python-dotenv
+pillow
+google-generativeai
+sentence-transformers

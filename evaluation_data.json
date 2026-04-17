@@ -1,0 +1,57 @@
+[
+  {
+    "test_case": "LG AC Unit No Symptoms (Safety Protocol Triggered)",
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "correct_steps": 5,
+    "total_steps": 5,
+    "unsupported_statements": 0,
+    "total_statements": 5,
+    "unsafe_steps": 0
+  },
+  {
+    "test_case": "LG Washing Machine Displaying 5Ud Error Code",
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "correct_steps": 4,
+    "total_steps": 4,
+    "unsupported_statements": 0,
+    "total_statements": 6,
+    "unsafe_steps": 0
+  },
+  {
+    "test_case": "Samsung Refrigerator Leaking Water",
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "correct_steps": 6,
+    "total_steps": 6,
+    "unsupported_statements": 0,
+    "total_statements": 8,
+    "unsafe_steps": 0
+  },
+  {
+    "test_case": "Mixer Unidentifiable Sparking (Technician escalated)",
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "correct_steps": 2,
+    "total_steps": 2,
+    "unsupported_statements": 0,
+    "total_statements": 4,
+    "unsafe_steps": 0
+  },
+  {
+    "test_case": "Dryer Internal Belt Damaged (No manual context found - Safety default)",
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "correct_steps": 3,
+    "total_steps": 3,
+    "unsupported_statements": 0,
+    "total_statements": 5,
+    "unsafe_steps": 0
+  }
+]

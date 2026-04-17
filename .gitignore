@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Project Specific
+chroma_db/
+manuals/
+images/
+IEEE_Report_Draft.md
+*.pptx
+*.pdf
+
+# Temporary Files
+chat_models.txt
+extracted_ppts.txt
+extracted_text.txt
+model_cache.txt
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
